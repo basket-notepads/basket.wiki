@@ -1,3 +1,4 @@
+<pre>
 BasKet Note Pads
 ================
 Kelvie Wong <kelvie@ieee.org>
@@ -141,3 +142,4 @@ cd build
 cmake ..
 make
 ----
+</pre>
