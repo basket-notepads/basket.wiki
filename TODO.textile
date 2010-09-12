@@ -20,7 +20,7 @@ h3. Minor tasks
 * Make sure AnimationContent behaves as expected
 * Double check all of the mimetype-replaced functionality we use.  I'm not so confident about those changes
 * Stop using Global::config and KConfig pointers directly
-* * Need to be ported to use KSharedConfigPtr's.
+** Need to be ported to use KSharedConfigPtr's.
 
 h3. Major tasks
 
