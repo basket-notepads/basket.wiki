@@ -15,12 +15,15 @@ h3. Minor tasks
 ** I plan (after they're ported) on submitting these two classes to kdelibs to replace them (they are a lot better than the ones in kdelibs currently); I've gotten the OK from Sébastien to relicense them to LGPL.
 ** This task can be done independent of basket; it should be quite trivial to test if these work with a small test app.
 * DBus interface (port from DCOP, which is still in the tree as basketdcopiface.h)
+** Done by Rui.
 * Remove unix dependency (we include unistd.h in several places for stuff like usleep)
+** Initial patch done by Rui -- just needs a touchup.
 * Remove QImageBlitz dependency (we just it just for fade; surely we can find another effect :)
 * Make sure AnimationContent behaves as expected
 * Double check all of the mimetype-replaced functionality we use.  I'm not so confident about those changes
 * Stop using Global::config and KConfig pointers directly
 ** Need to be ported to use KSharedConfigPtr's.
+* Remove duplicate code in BNPView::showPassive*
 
 h3. Major tasks
 
