@@ -8,6 +8,7 @@ h3. Minor tasks
 
 * Clean up the #includes in all of the files
 * Remove all of the FocusWidgets; use event filters
+** Done by Kelvie
 * Remove ClickableLabel (easy); use event filters
 * Use Phonon for the SoundContent, and perhaps AnimatedContent (and allow videos?)
 * Make sure KColorCombo2 and SystemTray work
