@@ -1,10 +1,10 @@
-h2.Porting TODO
+h2. Porting TODO
 
 If anyone would like to take on any of these tasks, drop me a line on the mailing list: "basket-devel@lists.sourceforge.net"mailto:basket-devel@lists.sourceforge.net.
 
 This list is by no means exhaustive, and feel free to add to this list.
 
-h3.Minor tasks
+h3. Minor tasks
 
 * Clean up the #includes in all of the files
 * Remove all of the FocusWidgets; use event filters
@@ -18,7 +18,7 @@ h3.Minor tasks
 * Remove unix dependency (we include unistd.h in several places for stuff like usleep)
 * Remove QImageBlitz dependency (we just it just for fade; surely we can find another effect :)
 
-h3.Major tasks
+h3. Major tasks
 
 * Of course, fix all of the compile errors
 * Make sure all the coordinate system conversions are right when placing and drawing (especially in Basket)
@@ -26,7 +26,7 @@ h3.Major tasks
 * Write some type of backup utility for Basket 1.0 baskets  when upgrading (in case anything goes wrong, we don't want people to lose their Baskets)
 * Kontact plugin (haven't looked at it yet)
 
-h2.After porting TODO
+h2. After porting TODO
 
 * Re-do the note factories to make it more extensible and dynamic (so we can have plugins later, perhaps)
 * The things from the OpenUsability site
