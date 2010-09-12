@@ -6,6 +6,7 @@ This list is by no means exhaustive, and feel free to add to this list.
 
 h3. Minor tasks
 
+* Move this TODO list over to Mantis when Lynoure's done with that
 * port all of the i18n().arg() calls
 ** right now, there are many times where we use i18n("%1 bar").arg(foo), this has to be changed to be i18n("%1 bar", foo)
 * Clean up the #includes in all of the files
@@ -21,6 +22,8 @@ h3. Minor tasks
 * Stop using Global::config and KConfig pointers directly
 ** Need to be ported to use KSharedConfigPtr's.
 * Remove duplicate code in BNPView::showPassive*
+* Find out why the BNPView (which is a QSplitter) doesn't resize right
+* Find out what's causing the stray w3.org/....dtd tags in the line edits when editing text (very likely the HTMLExporter)
 
 h3. Major tasks
 
