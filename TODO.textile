@@ -1,6 +1,6 @@
 h2. Porting TODO
 
-If anyone would like to take on any of these tasks, drop me a line on the mailing list: "basket-devel@lists.sourceforge.net"mailto:basket-devel@lists.sourceforge.net.
+If anyone would like to take on any of these tasks, drop me a line on the mailing list: "basket-devel@lists.sourceforge.net":mailto:basket-devel@lists.sourceforge.net.
 
 This list is by no means exhaustive, and feel free to add to this list.
 
