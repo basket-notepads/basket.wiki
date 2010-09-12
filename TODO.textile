@@ -17,6 +17,7 @@ h3. Minor tasks
 * DBus interface (port from DCOP, which is still in the tree as basketdcopiface.h)
 * Remove unix dependency (we include unistd.h in several places for stuff like usleep)
 * Remove QImageBlitz dependency (we just it just for fade; surely we can find another effect :)
+* Make sure AnimationContent behaves as expected
 
 h3. Major tasks
 
