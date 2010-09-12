@@ -18,6 +18,7 @@ h3. Minor tasks
 * Remove unix dependency (we include unistd.h in several places for stuff like usleep)
 * Remove QImageBlitz dependency (we just it just for fade; surely we can find another effect :)
 * Make sure AnimationContent behaves as expected
+* Double check all of the mimetype-replaced functionality we use.  I'm not so confident about those changes
 
 h3. Major tasks
 
