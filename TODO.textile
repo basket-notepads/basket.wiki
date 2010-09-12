@@ -6,17 +6,13 @@ This list is by no means exhaustive, and feel free to add to this list.
 
 h3. Minor tasks
 
+* port all of the i18n().arg() calls
+** right now, there are many times where we use i18n("%1 bar").arg(foo), this has to be changed to be i18n("%1 bar", foo)
 * Clean up the #includes in all of the files
-* Remove all of the FocusWidgets; use event filters
-** Done by Kelvie
-* Remove ClickableLabel (easy); use event filters
 * Use Phonon for the SoundContent, and perhaps AnimatedContent (and allow videos?)
 * Make sure KColorCombo2 and SystemTray work
-** For now, I think we should just use KColorCombo and KSystemTrayIcon from kdelibs
 ** I plan (after they're ported) on submitting these two classes to kdelibs to replace them (they are a lot better than the ones in kdelibs currently); I've gotten the OK from Sébastien to relicense them to LGPL.
 ** This task can be done independent of basket; it should be quite trivial to test if these work with a small test app.
-* DBus interface (port from DCOP, which is still in the tree as basketdcopiface.h)
-** Done by Rui.
 * Remove unix dependency (we include unistd.h in several places for stuff like usleep)
 ** Initial patch done by Rui -- just needs a touchup.
 * Remove QImageBlitz dependency (we just it just for fade; surely we can find another effect :)
@@ -28,12 +24,12 @@ h3. Minor tasks
 
 h3. Major tasks
 
-* Of course, fix all of the compile errors
 * Make sure all the coordinate system conversions are right when placing and drawing (especially in Basket)
 * Prepare for localization, try to use existing translations
 * Write some type of backup utility for Basket 1.0 baskets  when upgrading (in case anything goes wrong, we don't want people to lose their Baskets)
 * Kontact plugin (haven't looked at it yet)
 * Use KRichTextEdit as our base text editor
+** needs discussion
 
 h2. After porting TODO
 
