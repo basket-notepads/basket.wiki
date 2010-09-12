@@ -19,6 +19,8 @@ h3. Minor tasks
 * Remove QImageBlitz dependency (we just it just for fade; surely we can find another effect :)
 * Make sure AnimationContent behaves as expected
 * Double check all of the mimetype-replaced functionality we use.  I'm not so confident about those changes
+* Stop using Global::config and KConfig pointers directly
+* * Need to be ported to use KSharedConfigPtr's.
 
 h3. Major tasks
 
