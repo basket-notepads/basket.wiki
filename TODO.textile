@@ -27,6 +27,7 @@ h3. Major tasks
 * Prepare for localization, try to use existing translations
 * Write some type of backup utility for Basket 1.0 baskets  when upgrading (in case anything goes wrong, we don't want people to lose their Baskets)
 * Kontact plugin (haven't looked at it yet)
+* Use KRichTextEdit as our base text editor
 
 h2. After porting TODO
 
