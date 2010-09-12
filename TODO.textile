@@ -36,5 +36,5 @@ h2. After porting TODO
 * Large scale reworkings of the framework to accomodate Akonadi and the ideas from the OpenUsability site
 * Port Basket from Q3ScrollView to QGraphicsView
 * Split up all of the notecontents into separate files (and even a subdirectory)
-* See if the KDE guys will let me change KTextEdit to set "Allow Tabulations" always in kdelibs (so I don't have to manually find the menu item and disable it).
-** Or at least some kind of menu accessor so I don't have to compare localized strings to find that damn menu item.
+* See if the KDE guys will let me change KTextEdit to set "Allow Tabulations" always in kdelibs
+** Or at least some kind of menu accessor so I can actually do this.
