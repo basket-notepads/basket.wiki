@@ -1,0 +1,3 @@
+### Why am I getting "GPGME: Invalid crypto engine" message?
+Basket uses GPGME library for encrypting data of password-protected baskets.  GPGME requires gnupg to support the OpenPGP protocol.  At this time gnupg2 is not compatible with GPGME and so **gnupg must also be installed**. gnupg 1.x can be installed side by side with gnupg2.
+(_taken from [slapt-get FAQ](http://software.jaos.org/git/slapt-get/plain/FAQ.html)_)
