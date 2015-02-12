@@ -2,13 +2,15 @@
 
 Branch: https://github.com/basket-notepads/basket/tree/kde5port
 
-Status on 7.12.2014: basic build with cmake. Basket can run, but Settings window is still empty.
+Status on 12.02.2015: porting is ongoing. Many things from KDE 4 just work.
 
-[[img/basket-kde5.png]]
+[[img/basket-settings.png]]
+
+[[img/basket-file-metadata.png]]
 
 ### ToDo
 
-* [ ] Make Settings window show the KCM pages
+* [x] Make Settings window show the KCM pages
   * (see [KCMUtils - KSettings Namespace Reference](http://api.kde.org/frameworks-api/frameworks5-apidocs/kcmutils/html/namespaceKSettings.html))
   * Fix page icons
 * Port KDE4 components
@@ -20,8 +22,8 @@ Status on 7.12.2014: basic build with cmake. Basket can run, but Settings window
   * [ ] Cmake warnings (icons)
 * Source code porting
   * (check updated kde-dev-scripts)
-  * [ ] KFileMetaInfo - try KFileMetaData/Extractor or KMetaDataInfo (see Baloo extractor.cpp)
-  * [ ] system tray icon (KStatusNotifierItem vs. QSystemTrayIcon)
+  * [x] KFileMetaInfo - try KFileMetaData/Extractor or KMetaDataInfo (see Baloo extractor.cpp)
+  * [ ] system tray icon (~~KStatusNotifierItem~~ KDEPlatformSystemTrayIcon/QPlatformSystemTrayIcon)
   * [ ] BasketTreeListView::dragMoveEvent - qabstractitemmodeldatalist code is now commented out
   * [ ] Resolve porting TODOs (look for `PORTING SCRIPT`/`PORTING`/`PORT QT5` in the code)
   * [ ] `Qt*/*`-style includes are not in use? (e.g. `#include <QtGui/QPixmap>` not replaced with `#include <QPixmap>` - and it compiles)
