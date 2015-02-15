@@ -25,7 +25,7 @@ Status on 14.02.2015: Restored button box location (OK, Cancel are at the bottom
   * [x] KFileMetaInfo - try KFileMetaData/Extractor or KMetaDataInfo (see Baloo extractor.cpp)
   * [ ] system tray icon (~~KStatusNotifierItem~~ KDEPlatformSystemTrayIcon/QPlatformSystemTrayIcon)
   * [ ] BasketTreeListView::dragMoveEvent - qabstractitemmodeldatalist code is now commented out
-  * [ ] Resolve porting TODOs (look for `PORTING SCRIPT`/`PORTING`/`PORT QT5` in the code) _(in progress)_
+  * [x] Resolve porting TODOs (look for `PORTING SCRIPT`/`PORTING`/`PORT QT5` in the code)
   * [ ] `Qt*/*`-style includes are not in use? (e.g. `#include <QtGui/QPixmap>` not replaced with `#include <QPixmap>` - and it compiles)
 * Bugs
   * [ ] Default baskets not loaded on first start?
