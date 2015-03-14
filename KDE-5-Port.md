@@ -34,8 +34,9 @@ Status on 14.03.2015: Restored button box location (OK, Cancel are at the bottom
 ( ```m_url->fileDialog()->setAcceptMode(QFileDialog::AcceptSave); //<-- deprecated``` )
   * [x] LinkNote cannot be inserted (see console output)
   * [ ] Customize tags action is disabled; Add new tag causes QObject::connect complaints
-  Monitor terminal output for crash on exit (backtrace was often empty => no crash mail)
   * [ ] Select icon file dialog (Basket icon - Other icon) is frozen
+
+Monitor terminal output for crash on exit (backtrace was often empty => no crash mail)
 
 ### Test changed code
 * Phonon
