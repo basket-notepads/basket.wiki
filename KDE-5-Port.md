@@ -2,7 +2,7 @@
 
 Branch: https://github.com/basket-notepads/basket/tree/kde5port
 
-Status on 14.02.2015: Restored button box location (OK, Cancel are at the bottom again). Porting is ongoing.
+Status on 14.03.2015: Restored button box location (OK, Cancel are at the bottom again). Porting is ongoing.
 
 [[img/basket-settings.png]]
 
@@ -24,17 +24,21 @@ Status on 14.02.2015: Restored button box location (OK, Cancel are at the bottom
   * (check updated kde-dev-scripts)
   * [x] KFileMetaInfo - try KFileMetaData/Extractor or KMetaDataInfo (see Baloo extractor.cpp)
   * [ ] system tray icon (~~KStatusNotifierItem~~ KDEPlatformSystemTrayIcon/QPlatformSystemTrayIcon)
-  * [ ] BasketTreeListView::dragMoveEvent - qabstractitemmodeldatalist code is now commented out
+  * [x] BasketTreeListView::dragMoveEvent - qabstractitemmodeldatalist code is now commented out
   * [x] Resolve porting TODOs (look for `PORTING SCRIPT`/`PORTING`/`PORT QT5` in the code)
   * [ ] `Qt*/*`-style includes are not in use? (e.g. `#include <QtGui/QPixmap>` not replaced with `#include <QPixmap>` - and it compiles)
+  * [ ] Add [Kdelibs4ConfigMigrator](http://community.kde.org/Frameworks/Porting_Notes#Migrating_configuration)
 * Bugs
   * [ ] Default baskets not loaded on first start?
   * [ ] Export as Basket archive: two dialogs are shown at the same time
 ( ```m_url->fileDialog()->setAcceptMode(QFileDialog::AcceptSave); //<-- deprecated``` )
-  * [ ] LinkNote cannot be inserted (see console output)
+  * [x] LinkNote cannot be inserted (see console output)
   * [ ] Customize tags action is disabled; Add new tag causes QObject::connect complaints
+  Monitor terminal output for crash on exit (backtrace was often empty => no crash mail)
+  * [ ] Select icon file dialog (Basket icon - Other icon) is frozen
 
 ### Test changed code
 * Phonon
 * KUniqueApplication → QApplication
 * GPG key selection dialog, Password dialog (ButtonBox)
+* baskets and notes drag&drop (basket tree)
