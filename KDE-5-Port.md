@@ -2,11 +2,11 @@
 
 Branch: https://github.com/basket-notepads/basket/tree/kde5port
 
-Status on 14.03.2015: Restored button box location (OK, Cancel are at the bottom again). Porting is ongoing.
+Status on 17.03.2015: Fixed Font and Color drop-down lists on the toolbar (due to mistake they were shown as text buttons)
+
+[[img/kde5/font-combos.png]]
 
 [[img/basket-settings.png]]
-
-[[img/kde5/new-basket.png]]
 
 ### ToDo
 
