@@ -2,7 +2,7 @@
 
 Branch: https://github.com/basket-notepads/basket/tree/kde5port
 
-Status on 17.03.2015: Fixed Font and Color drop-down lists on the toolbar (due to mistake they were shown as text buttons)
+Status on 6.05.2015: Fixed Font and Color drop-down lists on the toolbar (due to mistake they were shown as text buttons)
 
 [[img/kde5/font-combos.png]]
 
@@ -17,9 +17,9 @@ Status on 17.03.2015: Fixed Font and Color drop-down lists on the toolbar (due t
   * [ ] Soprano, Nepomuk (CMakeLists and source)
 * Test optional components: GPG, libgit
 * Features in CMakeLists
-  * [ ] What should be OPTIONAL and what - REQUIRED
+  * [x] What should be OPTIONAL and what - REQUIRED
   * [ ] Can now remove "`X not found, configuring without`"
-  * [ ] Cmake warnings (icons)
+  * [ ] ~~Cmake warnings (icons)~~
 * Source code porting
   * (check updated kde-dev-scripts)
   * [x] KFileMetaInfo - try KFileMetaData/Extractor or KMetaDataInfo (see Baloo extractor.cpp)
