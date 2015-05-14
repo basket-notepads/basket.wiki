@@ -15,7 +15,7 @@ Status on 14.05.2015: Tested gpgme and libgit2 build (old gpg issues not fixed y
   * Fix page icons
 * Port KDE4 components
   * [ ] ~~Soprano, Nepomuk (CMakeLists and source)~~ Baloo does not seem to have custom indexing features yet (FileModifyJob has been removed). Write KRunner plugin from scratch?
-[x] Test optional components: GPG, libgit
+* [x] Test optional components: GPG, libgit
 * Features in CMakeLists
   * [x] What should be OPTIONAL and what - REQUIRED
   * [ ] Can now remove "`X not found, configuring without`"
