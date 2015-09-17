@@ -2,11 +2,11 @@
 
 Branch: https://github.com/basket-notepads/basket/tree/kde5port
 
-Status on 14.05.2015: Tested gpgme and libgit2 build (old gpg issues not fixed yet)
+Status on 16.09.2015: Fixed creation of Welcome baskets
+
+[[img/kde5/welcome-baskets.png]]
 
 [[img/kde5/locked-basket.png]]
-
-[[img/kde5/font-combos.png]]
 
 ### ToDo
 
@@ -29,12 +29,13 @@ Status on 14.05.2015: Tested gpgme and libgit2 build (old gpg issues not fixed y
   * [ ] `Qt*/*`-style includes are not in use? (e.g. `#include <QtGui/QPixmap>` not replaced with `#include <QPixmap>` - and it compiles)
   * [ ] Add [Kdelibs4ConfigMigrator](http://community.kde.org/Frameworks/Porting_Notes#Migrating_configuration)
 * Bugs
-  * [ ] Default baskets not loaded on first start?
+  * [x] Default baskets not loaded on first start?
   * [ ] Export as Basket archive: two dialogs are shown at the same time
 ( ```m_url->fileDialog()->setAcceptMode(QFileDialog::AcceptSave); //<-- deprecated``` )
   * [x] LinkNote cannot be inserted (see console output)
   * [ ] Customize tags action is disabled; Add new tag causes QObject::connect complaints
   * [ ] Select icon file dialog (Basket icon - Other icon) is frozen
+  * [ ] Note disappears after dragging it to other column
 
 Monitor terminal output for crash on exit (backtrace was often empty => no crash mail)
 
