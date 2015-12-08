@@ -2,7 +2,7 @@
 
 Branch: https://github.com/basket-notepads/basket/tree/kde5port
 
-Status on 16.09.2015: Fixed creation of Welcome baskets
+Status on 8.12.2015: Fixed Export as HTML
 
 [[img/kde5/welcome-baskets.png]]
 
@@ -33,7 +33,7 @@ Status on 16.09.2015: Fixed creation of Welcome baskets
   * [ ] Export as Basket archive: two dialogs are shown at the same time
 ( ```m_url->fileDialog()->setAcceptMode(QFileDialog::AcceptSave); //<-- deprecated``` )
   * [x] LinkNote cannot be inserted (see console output)
-  * [ ] Customize tags action is disabled; Add new tag causes QObject::connect complaints
+  * [x] Customize tags action is disabled; Add new tag causes QObject::connect complaints
   * [ ] Select icon file dialog (Basket icon - Other icon) is frozen
   * [ ] Note disappears after dragging it to other column
 
