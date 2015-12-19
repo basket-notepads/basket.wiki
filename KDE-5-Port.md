@@ -44,3 +44,4 @@ Monitor terminal output for crash on exit (backtrace was often empty => no crash
 * KUniqueApplication → QApplication
 * GPG key selection dialog, Password dialog (ButtonBox)
 * baskets and notes drag&drop (basket tree)
+* automatic migration of config and data from KDE4 [run from console and see debug messages]
