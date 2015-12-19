@@ -2,7 +2,7 @@
 
 Branch: https://github.com/basket-notepads/basket/tree/kde5port
 
-Status on 8.12.2015: Fixed Export as HTML
+Status on 19.12.2015: Added Kdelibs4ConfigMigrator (for copying config and data)
 
 [[img/kde5/welcome-baskets.png]]
 
@@ -27,7 +27,7 @@ Status on 8.12.2015: Fixed Export as HTML
   * [x] BasketTreeListView::dragMoveEvent - qabstractitemmodeldatalist code is now commented out
   * [x] Resolve porting TODOs (look for `PORTING SCRIPT`/`PORTING`/`PORT QT5` in the code)
   * [ ] `Qt*/*`-style includes are not in use? (e.g. `#include <QtGui/QPixmap>` not replaced with `#include <QPixmap>` - and it compiles)
-  * [ ] Add [Kdelibs4ConfigMigrator](http://community.kde.org/Frameworks/Porting_Notes#Migrating_configuration)
+  * [x] Add [Kdelibs4ConfigMigrator](http://community.kde.org/Frameworks/Porting_Notes#Migrating_configuration)
 * Bugs
   * [x] Default baskets not loaded on first start?
   * [ ] Export as Basket archive: two dialogs are shown at the same time
