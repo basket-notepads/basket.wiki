@@ -30,18 +30,18 @@ Status on 19.12.2015: Added Kdelibs4ConfigMigrator (for copying config and data)
   * [x] Add [Kdelibs4ConfigMigrator](http://community.kde.org/Frameworks/Porting_Notes#Migrating_configuration)
 * Bugs
   * [x] Default baskets not loaded on first start?
-  * [ ] Export as Basket archive: two dialogs are shown at the same time
+  * [x] Export as Basket archive: two dialogs are shown at the same time
 ( ```m_url->fileDialog()->setAcceptMode(QFileDialog::AcceptSave); //<-- deprecated``` )
   * [x] LinkNote cannot be inserted (see console output)
   * [x] Customize tags action is disabled; Add new tag causes QObject::connect complaints
   * [ ] Select icon file dialog (Basket icon - Other icon) is frozen
-  * [ ] Note disappears after dragging it to other column
+  * [x] Note disappears after dragging it to other column
 
 Monitor terminal output for crash on exit (backtrace was often empty => no crash mail)
 
 ### Test changed code
 * Phonon
-* KUniqueApplication → QApplication
+* KUniqueApplication → QApplication + KDBusService
 * GPG key selection dialog, Password dialog (ButtonBox)
 * baskets and notes drag&drop (basket tree)
 * automatic migration of config and data from KDE4 [run from console and see debug messages]
