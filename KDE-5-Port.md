@@ -2,7 +2,7 @@
 
 Branch: https://github.com/basket-notepads/basket/tree/kde5port
 
-Status on 19.12.2015: Added Kdelibs4ConfigMigrator (for copying config and data)
+Status on 7.03.2015: Fixed small GpgMe issues
 
 [[img/kde5/welcome-baskets.png]]
 
@@ -23,7 +23,7 @@ Status on 19.12.2015: Added Kdelibs4ConfigMigrator (for copying config and data)
 * Source code porting
   * (check updated kde-dev-scripts)
   * [x] KFileMetaInfo - try KFileMetaData/Extractor or KMetaDataInfo (see Baloo extractor.cpp)
-  * [ ] system tray icon (~~KStatusNotifierItem~~ KDEPlatformSystemTrayIcon/QPlatformSystemTrayIcon)
+  * [ ] system tray icon (~~KStatusNotifierItem~~ QSystemTrayIcon + QMenu)
   * [x] BasketTreeListView::dragMoveEvent - qabstractitemmodeldatalist code is now commented out
   * [x] Resolve porting TODOs (look for `PORTING SCRIPT`/`PORTING`/`PORT QT5` in the code)
   * [ ] `Qt*/*`-style includes are not in use? (e.g. `#include <QtGui/QPixmap>` not replaced with `#include <QPixmap>` - and it compiles)
@@ -34,7 +34,7 @@ Status on 19.12.2015: Added Kdelibs4ConfigMigrator (for copying config and data)
 ( ```m_url->fileDialog()->setAcceptMode(QFileDialog::AcceptSave); //<-- deprecated``` )
   * [x] LinkNote cannot be inserted (see console output)
   * [x] Customize tags action is disabled; Add new tag causes QObject::connect complaints
-  * [ ] Select icon file dialog (Basket icon - Other icon) is frozen
+  * [ ] Select icon file dialog (Basket icon - Other icon) is frozen ([bug in KDE](https://bugs.kde.org/show_bug.cgi?id=355310))
   * [x] Note disappears after dragging it to other column
 
 Monitor terminal output for crash on exit (backtrace was often empty => no crash mail)
