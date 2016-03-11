@@ -2,11 +2,9 @@
 
 Branch: https://github.com/basket-notepads/basket/tree/kde5port
 
-Status on 7.03.2015: Fixed small GpgMe issues
+The first ported version (2.49a) is released!
 
-[[img/kde5/welcome-baskets.png]]
-
-[[img/kde5/locked-basket.png]]
+[[img/kde5/welcome-baskets2.png]]
 
 ### ToDo
 
